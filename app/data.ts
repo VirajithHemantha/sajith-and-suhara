@@ -25,25 +25,27 @@ export const F = {
 };
 
 export const invitation = {
-  bride: "Nethmi",
-  groom: "Kavindu",
-  initials: ["N", "K"] as const,
+  groom: "Sajith",
+  bride: "Suhara",
+  groomFull: "D. Sajith Dilshan De Silva",
+  brideFull: "W. Suhara Mihindi De Silva",
+  groomParents: { father: "Mr. Sarath Dammika De Silva", mother: "Mrs. Kanthi Malrani De Silva" },
+  brideParents: { father: "Mr. Susitha Srilal De Silva", mother: "Mrs. Geethika Dulani De Silva" },
+  initials: ["S", "S"] as const,
   // ISO date-time with Sri Lanka offset — drives the countdown & calendar links
-  weddingStart: "2027-12-12T09:45:00+05:30",
-  weddingEnd: "2027-12-12T23:30:00+05:30",
-  dateLong: "Sunday, December 12, 2027",
-  dateShort: "12 . 12 . 27",
-  rsvpBy: "Kindly respond by the 15th of November 2027",
+  weddingStart: "2027-02-11T18:00:00+05:30",
+  weddingEnd: "2027-02-11T23:30:00+05:30",
+  dateLong: "Thursday, February 11, 2027",
+  dateShort: "11 . 02 . 27",
+  rsvpBy: "Kindly respond at your earliest convenience",
   maxGuests: 4,
 
   // Photos (set to null to show the "Your photo" placeholder)
   heroPhoto: "/photos/hero.webp" as string | null,
   storyPhoto: "/photos/story.webp" as string | null,
 
-
   events: [
-    { icon: "rings", title: "PORUWA CEREMONY", time: "9:45 AM", place: "Jetwing Lighthouse, Galle", detail: "Traditional Poruwa ceremony on the Ocean Lawn" },
-    { icon: "utensils", title: "RECEPTION", time: "6:30 PM", place: "Jetwing Lighthouse, Galle", detail: "Dinner, music and dancing in the Ballroom" },
+    { icon: "rings", title: "WEDDING CELEBRATION", time: "6:00 PM onwards", place: "Serenity Garden, Delduwa", detail: "Delduwa, Ambalangoda" },
   ],
 
   dressCode: {
@@ -53,8 +55,11 @@ export const invitation = {
   },
 
   venue: {
-    name: "Jetwing Lighthouse",
-    address: "Dadella, Galle 80000, Sri Lanka",
+    name: "Serenity Garden",
+    address: "Delduwa, Ambalangoda, Sri Lanka",
   },
 
+  // Google Apps Script web-app URL that saves RSVPs & wishes to Google Sheets.
+  // The GOOGLE_SCRIPT_URL environment variable overrides this if set.
+  sheetsWebAppUrl: "",
 };
