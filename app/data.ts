@@ -61,5 +61,5 @@ export const invitation = {
 
   // Google Apps Script web-app URL that saves RSVPs & wishes to Google Sheets.
   // The GOOGLE_SCRIPT_URL environment variable overrides this if set.
-  sheetsWebAppUrl: "",
+  sheetsWebAppUrl: "https://script.google.com/macros/s/AKfycbyj9cEH5gfn7j0FSMDs7eiLS5mrxhr1o5khvILAfcfFJBa3ensjcWlP43To3pCoznFZ5Q/exec",
 };
