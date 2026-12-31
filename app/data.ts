@@ -42,8 +42,9 @@ export const invitation = {
   maxGuests: 4,
 
   // Photos (set to null to show the "Your photo" placeholder)
-  heroPhoto: "/photos/hero.webp" as string | null,
-  storyPhoto: "/photos/story.webp" as string | null,
+  heroPhoto: "/photos/couple-hero.webp" as string | null,
+  storyPhotos: ["/photos/couple-illustration.webp", "/photos/couple-portrait.webp"] as (string | null)[],
+  footerPhoto: "/photos/couple-footer.webp",
 
   events: [
     { icon: "rings", title: "WEDDING CELEBRATION", time: "6:00 PM onwards", place: "Serenity Garden, Delduwa", detail: "Delduwa, Ambalangoda" },

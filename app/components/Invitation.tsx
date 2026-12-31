@@ -264,13 +264,19 @@ export default function Invitation({ guest }: { guest?: string }) {
           <Reveal className="-mt-8 mb-12 text-center sm:-mt-12 sm:mb-16">
             <p style={{ color: C.muted }}>Two hearts, one beautiful journey.</p>
           </Reveal>
-          <Reveal
-            className="group relative mx-auto w-[min(88%,420px)] overflow-hidden"
-            style={{ aspectRatio: "4 / 5", borderRadius: "260px 260px 18px 18px", border: "1px solid rgba(194, 121, 135, 0.35)", boxShadow: "0 30px 60px -34px rgba(6,29,59,0.45)", background: "#fff" }}
-          >
-            <Photo src={inv.storyPhoto} fit="contain" alt={`Illustration of ${inv.groom} and ${inv.bride}`} />
-            <div aria-hidden="true" className="pointer-events-none absolute inset-2.5" style={{ borderRadius: "248px 248px 12px 12px", border: "1px solid rgba(194, 121, 135, 0.45)" }} />
-          </Reveal>
+          <div className="mx-auto flex max-w-4xl flex-wrap justify-center gap-8 md:gap-10">
+            {inv.storyPhotos.map((src, i) => (
+              <Reveal
+                key={i}
+                delay={i * 0.15}
+                className="group relative w-[min(88%,420px)] md:w-[calc((100%-2.5rem)/2)] overflow-hidden"
+                style={{ aspectRatio: "4 / 5", borderRadius: "260px 260px 18px 18px", border: "1px solid rgba(194, 121, 135, 0.35)", boxShadow: "0 30px 60px -34px rgba(6,29,59,0.45)", background: "#fff" }}
+              >
+                <Photo src={src} fit="contain" alt={`Illustration of ${inv.groom} and ${inv.bride}`} />
+                <div aria-hidden="true" className="pointer-events-none absolute inset-2.5" style={{ borderRadius: "248px 248px 12px 12px", border: "1px solid rgba(194, 121, 135, 0.45)" }} />
+              </Reveal>
+            ))}
+          </div>
         </section>
       </div>
 
@@ -436,8 +442,8 @@ export default function Invitation({ guest }: { guest?: string }) {
               >
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="/photos/save-the-date.webp"
-                  alt={`Illustration of ${inv.groom} and ${inv.bride}`}
+                  src={inv.footerPhoto}
+                  alt={`${inv.groom} and ${inv.bride}`}
                   className="h-full w-full object-cover"
                   style={{ borderRadius: "194px 194px 11px 11px" }}
                 />
