@@ -31,12 +31,12 @@ export default function Countdown() {
         className="relative px-6 py-16 sm:py-24"
         style={{
           background:
-            "radial-gradient(130% 95% at 50% 0%, rgba(143,165,139,0.28) 0%, transparent 58%), radial-gradient(95% 75% at 50% 122%, rgba(199,162,75,0.18) 0%, transparent 60%), linear-gradient(135deg,#4A6151 0%,#2F4137 100%)",
-          borderTop: "1px solid rgba(216,190,132,0.45)",
-          borderBottom: "1px solid rgba(216,190,132,0.45)",
+            "radial-gradient(130% 95% at 50% 0%, rgba(249,206,217,0.28) 0%, transparent 58%), radial-gradient(95% 75% at 50% 122%, rgba(194,121,135,0.18) 0%, transparent 60%), linear-gradient(135deg,#15355F 0%,#061D3B 100%)",
+          borderTop: "1px solid rgba(236,180,188,0.45)",
+          borderBottom: "1px solid rgba(236,180,188,0.45)",
         }}
       >
-        <div aria-hidden="true" className="pointer-events-none absolute inset-3 rounded-[6px] sm:inset-5" style={{ border: "1px solid rgba(216,190,132,0.32)" }} />
+        <div aria-hidden="true" className="pointer-events-none absolute inset-3 rounded-[6px] sm:inset-5" style={{ border: "1px solid rgba(236,180,188,0.32)" }} />
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src="/eucalyptus-seal/countdown-floral.webp"
@@ -47,14 +47,14 @@ export default function Countdown() {
           style={{ opacity: 0.33 }}
         />
         <Reveal className="relative mx-auto max-w-4xl">
-          <div style={{ fontFamily: F.script, color: C.goldLight, fontSize: "clamp(1.8rem,4vw,2.6rem)" }}>We are getting</div>
+          <div style={{ fontFamily: F.script, color: C.blush, fontSize: "clamp(1.8rem,4vw,2.6rem)" }}>We are getting</div>
           <h2 className="uppercase tracking-[0.26em]" style={{ fontFamily: F.serif, fontWeight: 600, fontSize: "clamp(1.7rem,3.8vw,2.8rem)" }}>
             Married
           </h2>
           <div className="mx-auto mb-9 mt-4 flex items-center justify-center gap-3">
-            <span className="h-px w-12" style={{ background: "linear-gradient(90deg,transparent,rgba(216,190,132,0.9))" }} />
-            <span style={{ color: C.gold, fontSize: 12 }}>✦</span>
-            <span className="h-px w-12" style={{ background: "linear-gradient(-90deg,transparent,rgba(216,190,132,0.9))" }} />
+            <span className="h-px w-12" style={{ background: "linear-gradient(90deg,transparent,rgba(236,180,188,0.9))" }} />
+            <span style={{ color: C.rose, fontSize: 12 }}>✦</span>
+            <span className="h-px w-12" style={{ background: "linear-gradient(-90deg,transparent,rgba(236,180,188,0.9))" }} />
           </div>
 
           <div className="mx-auto grid max-w-lg grid-cols-4 gap-2.5 sm:gap-4">
@@ -65,9 +65,9 @@ export default function Countdown() {
                   key={unit}
                   className="relative flex aspect-[3/4] flex-col items-center justify-center overflow-hidden rounded-xl px-1 sm:rounded-2xl"
                   style={{
-                    background: "linear-gradient(180deg, rgba(255,253,248,0.17) 0%, rgba(255,253,248,0.045) 100%)",
-                    border: "1px solid rgba(216,190,132,0.5)",
-                    boxShadow: "0 16px 34px rgba(20,8,16,0.30), inset 0 1px 0 rgba(255,255,255,0.22)",
+                    background: "linear-gradient(180deg, rgba(255,250,250,0.17) 0%, rgba(255,250,250,0.045) 100%)",
+                    border: "1px solid rgba(236,180,188,0.5)",
+                    boxShadow: "0 16px 34px rgba(2,10,24,0.30), inset 0 1px 0 rgba(255,255,255,0.22)",
                     backdropFilter: "blur(3px)",
                     WebkitBackdropFilter: "blur(3px)",
                   }}
@@ -77,7 +77,7 @@ export default function Countdown() {
                       <motion.span
                         key={v}
                         className="block tabular-nums leading-none"
-                        style={{ fontFamily: F.serif, fontWeight: 600, color: "#FBF6EA", opacity: t ? 1 : 0.55 }}
+                        style={{ fontFamily: F.serif, fontWeight: 600, color: "#FFF5F6", opacity: t ? 1 : 0.55 }}
                         initial={{ y: "-60%", opacity: 0 }}
                         animate={{ y: 0, opacity: t ? 1 : 0.55 }}
                         exit={{ y: "60%", opacity: 0 }}
@@ -87,10 +87,10 @@ export default function Countdown() {
                       </motion.span>
                     </AnimatePresence>
                   </span>
-                  <span className="my-2 h-px w-6 sm:my-2.5 sm:w-8" style={{ background: "rgba(216,190,132,0.7)" }} aria-hidden="true" />
+                  <span className="my-2 h-px w-6 sm:my-2.5 sm:w-8" style={{ background: "rgba(236,180,188,0.7)" }} aria-hidden="true" />
                   <span
                     className="text-[0.5rem] uppercase tracking-[0.12em] sm:text-[0.62rem] sm:tracking-[0.24em]"
-                    style={{ fontFamily: F.sans, color: C.goldLight }}
+                    style={{ fontFamily: F.sans, color: C.blush }}
                   >
                     {unit}
                   </span>
@@ -98,7 +98,7 @@ export default function Countdown() {
               );
             })}
           </div>
-          <p className="mt-7 text-[0.72rem] uppercase tracking-[0.32em]" style={{ fontFamily: F.sans, color: "rgba(246, 239, 221, 0.78)" }}>
+          <p className="mt-7 text-[0.72rem] uppercase tracking-[0.32em]" style={{ fontFamily: F.sans, color: "rgba(253, 238, 240, 0.78)" }}>
             Until {inv.dateLong}
           </p>
         </Reveal>

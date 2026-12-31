@@ -1,18 +1,19 @@
 // All invitation content lives here — edit this file to personalise the template.
 
+// Navy, rose gold & blush theme
 export const C = {
-  bg: "#FBF8F1",
-  ink: "#3A4039",
-  green: "#4A6151",
-  greenDark: "#2F4137",
-  greenMid: "#587261",
-  greenDeep: "#3E5341",
-  sage: "#8FA58B",
-  gold: "#C7A24B",
-  goldLight: "#D8BE84",
-  muted: "#79817A",
-  card: "#FFFDF8",
-  cream: "#F6EFDD",
+  bg: "#FFF8F8",
+  ink: "#26324A",
+  navy: "#061D3B",
+  rose: "#C27987",
+  roseDeep: "#A2566A", // small text on light backgrounds
+  roseLight: "#E6AFAD",
+  blush: "#F9CED9",
+  gold: "#B8935A",
+  goldLight: "#E8CFA0",
+  muted: "#5F6980",
+  card: "#FFFDFD",
+  cream: "#FDEEF0",
 };
 
 export const F = {
@@ -50,8 +51,8 @@ export const invitation = {
 
   dressCode: {
     title: "Formal / Traditional",
-    text: "Sarees, osariyas and suits in soft sage, olive green, ivory or gold would be lovely.",
-    palette: ["#4A6151", "#8FA58B", "#F8F3EA", "#D8BE84", "#C7A24B"],
+    text: "Sarees, osariyas and suits in navy blue, blush pink, rose gold or gold would be lovely.",
+    palette: ["#061D3B", "#34435C", "#C27987", "#F9CED9", "#C9A66B"],
   },
 
   venue: {

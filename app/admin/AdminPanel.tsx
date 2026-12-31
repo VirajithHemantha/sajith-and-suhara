@@ -6,7 +6,7 @@ import { C, F, invitation as inv } from "../data";
 import { cleanName, displayName, greeting, inviteLink, inviteMessage, PREFIXES, type Prefix } from "../lib/guest";
 
 const label = "mb-1.5 block text-[0.68rem] font-semibold uppercase tracking-[0.18em]";
-const field = { fontFamily: F.sans, background: "#fff", border: "1px solid rgba(199, 162, 75, 0.5)", borderRadius: 10, color: C.ink };
+const field = { fontFamily: F.sans, background: "#fff", border: "1px solid rgba(194, 121, 135, 0.5)", borderRadius: 10, color: C.ink };
 
 type Generated = { name: string; link: string; message: string };
 
@@ -65,10 +65,10 @@ export default function AdminPanel() {
     <main className="min-h-screen px-5 py-10 sm:py-16" style={{ background: C.bg, color: C.ink, fontFamily: F.sans }}>
       <div className="mx-auto max-w-xl">
         <header className="mb-8 text-center">
-          <p className="text-[0.7rem] uppercase tracking-[0.32em]" style={{ color: C.gold }}>
+          <p className="text-[0.7rem] uppercase tracking-[0.32em]" style={{ color: C.roseDeep }}>
             {inv.groom} &amp; {inv.bride}
           </p>
-          <h1 className="mt-2 text-2xl" style={{ fontFamily: F.marcellus, color: C.green, letterSpacing: "0.04em" }}>
+          <h1 className="mt-2 text-2xl" style={{ fontFamily: F.marcellus, color: C.navy, letterSpacing: "0.04em" }}>
             Invitation Link Generator
           </h1>
         </header>
@@ -76,11 +76,11 @@ export default function AdminPanel() {
         <form
           onSubmit={generate}
           className="rounded-2xl p-6 sm:p-8"
-          style={{ background: C.card, border: "1px solid rgba(199, 162, 75, 0.35)", boxShadow: "0 24px 50px -36px rgba(70,40,30,0.45)" }}
+          style={{ background: C.card, border: "1px solid rgba(194, 121, 135, 0.35)", boxShadow: "0 24px 50px -36px rgba(6,29,59,0.45)" }}
         >
           <div className="grid gap-4 sm:grid-cols-[minmax(0,10rem)_1fr]">
             <div>
-              <label htmlFor="adm-prefix" className={label} style={{ color: C.gold }}>
+              <label htmlFor="adm-prefix" className={label} style={{ color: C.roseDeep }}>
                 Select prefix
               </label>
               <select
@@ -98,7 +98,7 @@ export default function AdminPanel() {
               </select>
             </div>
             <div>
-              <label htmlFor="adm-name" className={label} style={{ color: C.gold }}>
+              <label htmlFor="adm-name" className={label} style={{ color: C.roseDeep }}>
                 Guest name
               </label>
               <input
@@ -115,11 +115,11 @@ export default function AdminPanel() {
           </div>
 
           <p className="mt-4 text-sm" style={{ color: C.muted }}>
-            Greeting preview: <strong style={{ color: C.green }}>{preview ? greeting(preview) : "—"}</strong>
+            Greeting preview: <strong style={{ color: C.navy }}>{preview ? greeting(preview) : "—"}</strong>
           </p>
 
           {error && (
-            <p className="mt-3 text-sm" style={{ color: "#a0453a" }} role="alert">
+            <p className="mt-3 text-sm" style={{ color: "#B3261E" }} role="alert">
               {error}
             </p>
           )}
@@ -127,7 +127,7 @@ export default function AdminPanel() {
           <button
             type="submit"
             className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full py-3.5 text-[0.78rem] font-semibold uppercase tracking-[0.2em] transition-transform active:scale-95"
-            style={{ background: "linear-gradient(135deg,#587261,#3E5341)", color: C.cream }}
+            style={{ background: "linear-gradient(135deg,#1F3F6B,#0B2A52)", color: C.cream }}
           >
             <Link2 className="h-4 w-4" aria-hidden /> Generate Link
           </button>
@@ -138,7 +138,7 @@ export default function AdminPanel() {
               disabled={!canCopy}
               onClick={() => result && copy(result.link, "Link copied!")}
               className="inline-flex items-center justify-center gap-2 rounded-full py-3 text-[0.72rem] font-semibold uppercase tracking-[0.16em] transition-opacity disabled:cursor-not-allowed disabled:opacity-40"
-              style={{ border: `1px solid ${C.green}`, color: C.green, background: "transparent" }}
+              style={{ border: `1px solid ${C.navy}`, color: C.navy, background: "transparent" }}
             >
               <Copy className="h-4 w-4" aria-hidden /> Copy Link Only
             </button>
@@ -147,7 +147,7 @@ export default function AdminPanel() {
               disabled={!canCopy}
               onClick={() => result && copy(result.message, "Message copied!")}
               className="inline-flex items-center justify-center gap-2 rounded-full py-3 text-[0.72rem] font-semibold uppercase tracking-[0.16em] transition-opacity disabled:cursor-not-allowed disabled:opacity-40"
-              style={{ border: `1px solid ${C.green}`, color: C.green, background: "transparent" }}
+              style={{ border: `1px solid ${C.navy}`, color: C.navy, background: "transparent" }}
             >
               <MessageSquareHeart className="h-4 w-4" aria-hidden /> Copy Full Message
             </button>
@@ -160,14 +160,14 @@ export default function AdminPanel() {
         </form>
 
         {result && (
-          <section className="mt-6 rounded-2xl p-6 sm:p-8" style={{ background: "#fff", border: "1px solid rgba(199, 162, 75, 0.3)", opacity: stale ? 0.55 : 1 }}>
-            <h2 className={label} style={{ color: C.gold }}>
+          <section className="mt-6 rounded-2xl p-6 sm:p-8" style={{ background: "#fff", border: "1px solid rgba(194, 121, 135, 0.3)", opacity: stale ? 0.55 : 1 }}>
+            <h2 className={label} style={{ color: C.roseDeep }}>
               Generated link
             </h2>
-            <a href={result.link} target="_blank" rel="noopener noreferrer" className="block break-all text-sm underline" style={{ color: C.green }}>
+            <a href={result.link} target="_blank" rel="noopener noreferrer" className="block break-all text-sm underline" style={{ color: C.navy }}>
               {result.link}
             </a>
-            <h2 className={`${label} mt-6`} style={{ color: C.gold }}>
+            <h2 className={`${label} mt-6`} style={{ color: C.roseDeep }}>
               Message preview
             </h2>
             <pre className="whitespace-pre-wrap text-sm leading-relaxed" style={{ fontFamily: F.sans, color: C.ink }}>
@@ -179,7 +179,7 @@ export default function AdminPanel() {
 
       <div className="pointer-events-none fixed inset-x-0 bottom-6 flex justify-center" aria-live="polite">
         {toast && (
-          <span className="inline-flex items-center gap-2 rounded-full px-5 py-2 text-sm shadow-lg" style={{ background: C.green, color: C.cream }}>
+          <span className="inline-flex items-center gap-2 rounded-full px-5 py-2 text-sm shadow-lg" style={{ background: C.navy, color: C.cream }}>
             <Check className="h-4 w-4" aria-hidden /> {toast}
           </span>
         )}
